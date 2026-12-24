@@ -1,0 +1,9 @@
+{
+  "name": "go",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    // พิมพ์ชื่อผิดก็ยังมาเจอหน้ารวม
+    "not_found_handling": "single-page-application"
+  }
+}

@@ -43,6 +43,8 @@ main { display: grid; gap: 14px; padding-bottom: 48px; }
 .brick .art img { width: 38%; right: 18px; bottom: 0; }
 .team { --bg: #ffcf4d; --fg: var(--ink); }
 .team .art img { width: 40%; right: 14px; bottom: 0; image-rendering: pixelated; }
+.kraft { --bg: #d9dde2; --fg: var(--ink); }
+.kraft .art img { width: 30%; right: 18px; bottom: 14px; }
 
 @media (hover: hover) { .tile:hover .art img { transform: scale(1.06); } }
 .tile:active { transform: scale(.98); }
@@ -62,6 +64,7 @@ main { display: grid; gap: 14px; padding-bottom: 48px; }
   .cards .art img { width: 68%; right: -8%; bottom: 20px; }
   .brick .art img { width: 50%; right: 24px; }
   .team .art img { width: 56%; right: 18px; }
+  .kraft .art img { width: 38%; right: 28px; bottom: 20px; }
 }
 @media (min-width: 1000px) {
   header { display: flex; align-items: flex-end; justify-content: space-between; }
@@ -77,5 +80,7 @@ main { display: grid; gap: 14px; padding-bottom: 48px; }
   .cards .art img { width: 76%; right: -10%; }
   .chess .art img { width: 70%; right: 4%; bottom: 58px; }
   .gems .art img { width: 68%; right: 18px; bottom: 62px; }
+  .kraft { grid-column: 1 / -1; min-height: 330px; }
+  .kraft .art img { width: auto; height: 88%; right: 8%; }
 }
 @media (prefers-reduced-motion: reduce) { .fish .swim { animation: none; } .tile, .art img { transition: none; } }
